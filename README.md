@@ -1,0 +1,2 @@
+# dehset
+açık dünya
